@@ -82,6 +82,6 @@ Capture these with the phone app and the method in [docs/REVERSE-ENGINEERING.md]
 
 | Name suffix | Firmware string | Strip | Commands confirmed | Tested by |
 |---|---|---|---|---|
-| `FA` | `SL-10Y68K1R24V102` | Amazon RGB strip | power, color, brightness, effects, speed | @maintainer |
+| `FA` | `SL-10Y68K1R24V102` | Amazon RGB strip | power, color, brightness, effects, speed | @Rocciadura |
 
 Add a row when you test yours (see [CONTRIBUTING.md](../../CONTRIBUTING.md)).

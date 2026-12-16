@@ -22,7 +22,7 @@ Your strip isn't here? → [Map it](docs/REVERSE-ENGINEERING.md) and [send a PR]
 Needs Python 3.9+ and a Bluetooth LE adapter (Windows 10+, Linux with BlueZ, or macOS).
 
 ```bash
-git clone https://github.com/<you>/ble-led-protocols
+git clone https://github.com/Rocciadura/ble-led-protocols
 cd ble-led-protocols
 pip install -e .
 ```
