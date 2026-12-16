@@ -37,8 +37,7 @@
       "name_suffix": "FA",
       "firmware": "SL-10Y68K1R24V102",
       "hardware": "Amazon RGB strip",
-      "confirmed": ["power", "color", "brightness"],
-      "pending": ["effect", "speed"]
+      "confirmed": ["power", "color", "brightness", "effect", "speed"]
     }
   ]
 }
