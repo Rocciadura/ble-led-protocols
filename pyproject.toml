@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bleled"
+version = "0.1.0"
+description = "Open map of cheap Bluetooth LE LED strip protocols (ELK-BLEDOM, Triones, ...) with tools to reverse engineer new ones"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["bleak>=0.22"]
+keywords = ["bluetooth", "ble", "led", "rgb", "elk-bledom", "reverse-engineering", "smart-home"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Home Automation",
+  "Topic :: System :: Hardware",
+]
+
+[project.scripts]
+bleled = "bleled.__main__:main"
+
+[tool.setuptools]
+packages = ["bleled"]

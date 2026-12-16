@@ -1,0 +1,47 @@
+name: Device report
+description: Tested a strip with this project (it worked, partly worked, or didn't)
+labels: ["device-report"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Advertised name
+      description: As shown by `python -m bleled scan --all` (e.g. ELK-BLEDOM FA)
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Phone app
+      description: The app the strip came with
+  - type: input
+    id: firmware
+    attributes:
+      label: Model / firmware string
+      description: Any readable value from `python -m bleled dump <address>`
+  - type: textarea
+    id: gatt
+    attributes:
+      label: GATT dump
+      description: Output of `python -m bleled dump <address>`. Remove the MAC address.
+      render: text
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      options:
+        - label: power
+        - label: color
+        - label: brightness
+        - label: effects
+        - label: speed
+  - type: input
+    id: where
+    attributes:
+      label: Where you bought it (optional)
+      description: Store and product title. No affiliate links.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Wrong color order, dropped commands, anything odd

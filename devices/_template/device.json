@@ -1,0 +1,29 @@
+{
+  "id": "your-protocol-id",
+  "name": "Human readable name",
+  "status": "unverified",
+  "advertised_names": [],
+  "apps": [],
+  "pairing_required": false,
+  "gatt": {
+    "service": "",
+    "write": "",
+    "notify": null,
+    "write_type": "write-without-response"
+  },
+  "frame": {
+    "length": 0,
+    "template": "",
+    "checksum": null
+  },
+  "commands": {
+    "power_on": "",
+    "power_off": "",
+    "color": "",
+    "brightness": "",
+    "effect": "",
+    "speed": ""
+  },
+  "effects": {},
+  "tested": []
+}

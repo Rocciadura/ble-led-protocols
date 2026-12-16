@@ -1,0 +1,44 @@
+{
+  "id": "elk-bledom",
+  "name": "ELK-BLEDOM",
+  "status": "verified",
+  "advertised_names": ["ELK-BLEDOM", "ELK-BLE", "MELK", "ELK-LAMPL", "ELK-BULB"],
+  "apps": ["duoCo Strip", "Lotus Lantern", "Lotus Lamp X"],
+  "pairing_required": false,
+  "gatt": {
+    "service": "0000fff0-0000-1000-8000-00805f9b34fb",
+    "write": "0000fff3-0000-1000-8000-00805f9b34fb",
+    "notify": "0000fff4-0000-1000-8000-00805f9b34fb",
+    "write_type": "write-without-response"
+  },
+  "frame": {
+    "length": 9,
+    "template": "7E 00 {cmd} {a} {b} {c} {d} 00 EF"
+  },
+  "commands": {
+    "power_on":   "7E 00 04 F0 00 01 FF 00 EF",
+    "power_off":  "7E 00 04 00 00 00 FF 00 EF",
+    "color":      "7E 00 05 03 {r} {g} {b} 00 EF",
+    "brightness": "7E 00 01 {percent} 00 00 00 00 EF",
+    "effect":     "7E 00 03 {effect} 03 00 00 00 EF",
+    "speed":      "7E 00 02 {percent} 00 00 00 00 EF"
+  },
+  "effects": {
+    "jump_3": "87", "jump_7": "88",
+    "crossfade_3": "89", "crossfade_7": "8A",
+    "fade_red": "8B", "fade_green": "8C", "fade_blue": "8D",
+    "fade_yellow": "8E", "fade_cyan": "8F", "fade_purple": "90", "fade_white": "91",
+    "crossfade_red_green": "92", "crossfade_red_blue": "93", "crossfade_green_blue": "94",
+    "strobe_7": "95", "strobe_red": "96", "strobe_green": "97", "strobe_blue": "98",
+    "strobe_yellow": "99", "strobe_cyan": "9A", "strobe_purple": "9B", "strobe_white": "9C"
+  },
+  "tested": [
+    {
+      "name_suffix": "FA",
+      "firmware": "SL-10Y68K1R24V102",
+      "hardware": "Amazon RGB strip",
+      "confirmed": ["power", "color", "brightness"],
+      "pending": ["effect", "speed"]
+    }
+  ]
+}

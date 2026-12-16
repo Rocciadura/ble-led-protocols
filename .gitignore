@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.spec
+*.exe
+.venv/
+venv/
+# capture files can contain personal data: never commit them
+*.log
+*.pcap
+*.pcapng
+*.cfa
+bugreport*.zip

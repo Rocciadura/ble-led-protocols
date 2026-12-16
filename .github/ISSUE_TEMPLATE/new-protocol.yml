@@ -1,0 +1,35 @@
+name: Unknown controller / help mapping
+description: Found a controller this project doesn't know yet
+labels: ["new-protocol", "help wanted"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Advertised name
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Phone app
+    validations:
+      required: true
+  - type: textarea
+    id: gatt
+    attributes:
+      label: GATT dump
+      description: Output of `python -m bleled dump <address>`. Remove the MAC address.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: frames
+    attributes:
+      label: Captured frames
+      description: |
+        Frames the app sent, each with the action you did (see docs/REVERSE-ENGINEERING.md).
+        Paste only the hex values, not the raw log file.
+      placeholder: |
+        power off -> cc 24 33
+        red       -> 56 ff 00 00 00 f0 aa
+      render: text
